@@ -1,0 +1,18 @@
+[data-component='details'] {
+  border-top: 1px solid var(--color-border);
+
+  & details {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  & summary {
+    padding: 0.75rem 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  & p {
+    padding: 0 0.5rem 1rem;
+    color: var(--color-text-muted);
+  }
+}

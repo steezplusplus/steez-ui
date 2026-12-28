@@ -15,6 +15,21 @@ export const accordionProps = [
   },
 ];
 
+export const detailsProps = [
+  {
+    title: 'Panel 1',
+    content: loremIpsum({ count: 3, units: 'sentences' }),
+  },
+  {
+    title: 'Panel 2',
+    content: loremIpsum({ count: 3, units: 'sentences' }),
+  },
+  {
+    title: 'Panel 3',
+    content: loremIpsum({ count: 3, units: 'sentences' }),
+  },
+];
+
 export const tabsProps = [
   {
     id: '0',
